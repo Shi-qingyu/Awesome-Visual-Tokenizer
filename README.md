@@ -263,6 +263,7 @@ Additional discrete tokenizer designs and quantization studies. AliTok aligns di
 | HQ-VAE | HQ-VAE: Hierarchical Discrete Representation Learning with Variational Bayes | [Paper](https://arxiv.org/abs/2401.00365) | - |
 | LG-VQ | LG-VQ: Language-Guided Codebook Learning | [Paper](https://arxiv.org/abs/2405.14206) | - |
 | OmniTokenizer | OmniTokenizer: A Joint Image-Video Tokenizer for Visual Generation | [Paper](https://arxiv.org/abs/2406.09399) | [FoundationVision/OmniTokenizer](https://github.com/FoundationVision/OmniTokenizer) |
+| VTBench | VTBench: Evaluating Visual Tokenizers for Autoregressive Image Generation | [Paper](https://arxiv.org/abs/2505.13439) | [huawei-lin/VTBench](https://github.com/huawei-lin/VTBench) |
 | AliTok | AliTok: Towards Sequence Modeling Alignment between Tokenizer and Autoregressive Model | [Paper](https://arxiv.org/abs/2506.05289) | - |
 | Wasserstein VQ (2025 study) | Enhancing Vector Quantization with Distributional Matching: A Theoretical and Empirical Study | [Paper](https://arxiv.org/abs/2506.15078) | [VQ-Research/Wasserstein-VQ](https://github.com/VQ-Research/Wasserstein-VQ) |
 | Wasserstein VQ (2026 framework) | Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework | [Paper](https://arxiv.org/abs/2607.15933) | [VQ-Research/Wasserstein-VQ](https://github.com/VQ-Research/Wasserstein-VQ) |
